@@ -15,7 +15,7 @@ screen -ls Query all running windows
 screen -r Window name Restoring window
 ```
 ```
-./lotus net connect /ip4/47.241.189.54/tcp/35569/p2p/12D3KooWRQwkeyMhpZKKfJ1gUcCP184P6YM5nhvRZKobsgA5vy1P
+./lotus net connect /ip4/15.197.182.242/tcp/35569/p2p/12D3KooWRQwkeyMhpZKKfJ1gUcCP184P6YM5nhvRZKobsgA5vy1P
 ```
 
 # Create a wallet
@@ -26,7 +26,7 @@ screen -r Window name Restoring window
 Get wallet address
 
 # Request pledged coins
-[Get test coins](http://47.241.189.54)
+[Get test coins](https://hose.worlddb.io/)
 
 # Run Miner
 
