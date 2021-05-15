@@ -9,7 +9,7 @@
 ## Memory-RAM
 * A minimum of 128G 
 ## Graphics card - GPU
-* A high performance graphics card is recommended, and the following has been tested.
+* A high performance graphics card is recommended, and the following has been tested.
 
 | Device Name              | Cores   |
 |--------------------------|---------|
