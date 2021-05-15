@@ -1,4 +1,4 @@
-# 安装
+# Installation
 
 
 ```
@@ -10,23 +10,23 @@ chmod -R 777 wd
 cd wd
 ```
 
-# 环境变量配置
+# Environment variable configuration
 
 ```
 source $HOME/.cargo/env
 export RUSTFLAGS="-C target-cpu=native -g"
 ```
 
-# 可选多窗口
+# Optional multi-window
 ```
 apt install screen
 ```
 
-* 中国区配置
+* Configuration in China
 ```
 export IPFS_GATEWAY=https://proof-parameters.s3.cn-south-1.jdcloud-oss.com/ipfs/
 ```
-* 已安装过清除数据
+* Installed purge data
 ```
 rm -rf ~/.lotus/
 rm -rf ~/.lotusminer/
