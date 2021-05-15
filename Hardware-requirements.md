@@ -3,13 +3,13 @@
 * 8-core CPU and 32 GB of RAM. Models with Intel® SHA Extensions (AMD Zen or higher microarchitecture, or Intel Ice Lake or higher) will run much faster.
 * Enough space for storage (preferably on an SSD). The chain is growing at a rate of about 12GB per week.
 
-# 矿工
-## 处理器-CPU
-* 最低8核心CPU
-## 内存-RAM
-* 最低128G内存
-## 显卡-GPU
-* 建议使用性能较强的显卡,以下经过测试
+# Miners
+## Processor-CPU
+* A minimum of 8-core CPU
+## Memory-RAM
+* A minimum of 128G 
+## Graphics card - GPU
+* A high performance graphics card is recommended, and the following has been tested.
 
 | Device Name              | Cores   |
 |--------------------------|---------|
@@ -34,17 +34,17 @@
 | GeForce GTX 1650 SUPER   | 1280    |
 | GeForce GTX 1650         | 896     |
 
-## 硬盘-Disk
-* 1TB以上NVME硬盘用于缓存存储,还需要其他硬盘用于文件存储.
+## Hard disk-Disk
+* 1TB+ NVME hard disk for cache and storage, and additional hard drives are required for file storage.
 
 
-# 矿工流程
-|               操作               |           CPU 用量           | GPU 用量 | 内存 (32GiB 扇区) |                                                                    备注                                                                   |
+# Process for miners
+|               Operation              |           CPU usage           | GPU usage | Memory (32GiB sectors) |                                                                    Remarks                                                                   |
 |:--------------------------------:|:----------------------------:|:--------:|:-----------------:|:-----------------------------------------------------------------------------------------------------------------------------------------:|
-| 密封: 预交付（preCommit） 阶段 1 | 是 (1 核心或 1 Core-Complex) |    否    |       128GiB      | PoRep SDR编码。 不适合并行化。 核心使用量取决于 FIL_PROOFS_USE_MULTICORE_SDR  (opens new window)的值。 |
-| 密封: 预交付（preCommit） 阶段 2 | 是 (当没有 GPU 时，全部核心) |    是    |       128GiB      |                                    使用波塞冬（Poseidon）哈希算法生成 Merkle 树。 仅有 CPU 时速度较慢。                                   |
-|        密封: commit 阶段 1       |         是 (全部核心)        |    否    |         -         |                                                                                                                                           |
-|        密封: commit 阶段 2       | 是 (当没有 GPU 时，全部核心) |    是    |      ~ 192GiB     |                                                           仅有 CPU 时速度较慢。                                                           |
-|               拆封               |           是 (1 核心)          |    否    |       128GiB      |                                                                                                                                           |
-|          证明 WindowPoSt         | 是 (当没有 GPU 时，全部核心) |    是    |         -         |                                   WindowPoSts 必须在 30 分钟内提交。 当没有可用的GPU时，越多的CPU越快。                                   |
-|         证明 WinningPoSt         |              是              |    否    |         -         |                                           WinningPoSt 是一种强度较低的计算。 必须在25秒内完成。                                           |
+| Seal: pre-commit Phase 1 | Yes (1 Core or 1 Core-Complex) |    No    |       128GiB      | PoRep SDR encoding. Not suitable for parallelization. Core usage depends on the value of FIL_PROOFS_USE_MULTICORE_SDR (opens new window). |
+| Seal: preCommit Phase 2 | Yes (all cores when no GPU is available) |    Yes    |       128GiB      |                                    Uses the Poseidon hashing algorithm to generate Merkle trees. Slower when only CPU is available.                                   |
+|        Seal: commit Phase 1       |         Yes (all core)        |    No    |         -         |                                                                                                                                           |
+|        Seal: commit Phase 2       | Yes (all cores when no GPU is available) |    Yes    |      ~ 192GiB     |                                                           Slower when only CPU is available.                                                           |
+|               Unpacking               |         Yes (1 core)          |    No    |       128GiB      |                                                                                                                                           |
+|          Proof of WindowPoSt         | Yes (all cores when no GPU is available) |    Yes    |         -         |                                   WindowPoSts must be submitted within 30 minutes. When there are no GPUs available, the more CPUs, the faster.                                   |
+|         Proof of WinningPoSt         |              Yes              |    No    |         -         |                                           WinningPoSt is a less intensive calculation. It must be completed within 25 seconds.                                           |
