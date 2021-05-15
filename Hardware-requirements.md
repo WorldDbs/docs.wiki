@@ -1,6 +1,6 @@
 # Nodes
 * Installed on macOS or Linux. Windows is not currently supported.
-* 8-core CPU and 32 GB of RAM. Models with Intel® SHA Extensions (AMD Zen or higher microarchitecture, or Intel Ice Lake or higher) will run much faster.
+* 8-core CPU and 32 GB of RAM. Models with Intel® SHA Extensions (AMD Zen or higher microarchitecture, or Intel Ice Lake or higher) will run much faster.
 * Enough space for storage (preferably on an SSD). The chain is growing at a rate of about 12GB per week.
 
 # 矿工
