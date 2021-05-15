@@ -1,1 +1,7 @@
 The technical documents illustrated in the World Database project are not intended for sale or a solicitation of bids for shares, securities or other regulated products of the relevant companies. This document cannot be used as a prospectus or any other form of standardized contractual document, nor does it constitute an offer or solicitation of investment advice for securities or any other regulated products in any jurisdiction.
+
+This document does not constitute any sale, subscription or invitation to others to purchase and subscribe to any securities, and form of contact, contract or promise based on it.
+
+No information or analysis presented in this document constitutes a recommendation to engage in any decision to invest in tokens, and no specific recommendation with a predisposition to do so will be made.
+
+The World Database Foundation is not responsible for any direct or indirect loss of assets resulting from participation in this project. This document may be modified or replaced at any time, however, we are under no obligation to update this version of the white paper or provide readers with access to additional information. The World Database Foundation holds the right of final interpretation of this document.
