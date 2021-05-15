@@ -1,7 +1,7 @@
-# 节点
-* 已安装 macOS 或者 Linux 系统.目前不支持Windows系统.
-* 8核心 CPU 和 32 GB 内存. 支持 Intel® SHA Extensions (AMD Zen 以上的微架构, 或者 Intel Ice Lake 以上) 的机型将大大加快其运行速度.
-* 足够的空间来存储(最好是在SSD上). 链以大约每周 12GB 的速度增长.
+# Nodes
+* Installed on macOS or Linux. Windows is not currently supported.
+* 8-core CPU and 32 GB of RAM. Models with Intel® SHA Extensions (AMD Zen or higher microarchitecture, or Intel Ice Lake or higher) will run much faster.
+* Enough space for storage (preferably on an SSD). The chain is growing at a rate of about 12GB per week.
 
 # 矿工
 ## 处理器-CPU
