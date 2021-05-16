@@ -3,7 +3,7 @@
 
 ```
 cd /
-wget https://github.com/WorldDbs/Lotus/releases/download/v0.1.0/wd-master.zip
+wget https://github.com/WorldDbs/Lotus/releases/download/0.1.1/wd-master0.1.1.zip
 apt install unzip -y
 unzip wd-master.zip
 chmod -R 777 wd
